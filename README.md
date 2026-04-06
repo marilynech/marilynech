@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=500&lines=Software+Developer+%F0%9F%92%BB;Based+in+New+York+City+%F0%9F%97%BD%EF%B8%8F;Always+learning+something+new+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Software+Developer+%F0%9F%92%BB;Based+in+New+York+City+%F0%9F%97%BD%EF%B8%8F;Always+learning+something+new+%E2%9C%A8" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -54,8 +54,8 @@
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=marilynech&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=818cf8&text_color=e2e8f0" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marilynech&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=e2e8f0" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=marilynech&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=7dd3fc&text_color=e2e8f0&cache_seconds=1800" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marilynech&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&cache_seconds=1800" />
 </div>
 
 ---
