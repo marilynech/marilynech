@@ -52,8 +52,7 @@
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=marilynech&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=7dd3fc&text_color=e2e8f0&cache_seconds=1800" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marilynech&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&cache_seconds=1800" />
+  <img height="160" src="https://streak-stats.demolab.com?user=marilynech&theme=dark&hide_border=true&background=0d1117&ring=38bdf8&fire=7dd3fc&currStreakLabel=38bdf8" />
 </div>
 
 ---
