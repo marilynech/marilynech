@@ -1,0 +1,157 @@
+<svg width="860" height="160" viewBox="0 0 860 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#7dd3fc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bae6fd;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" style="stop-color:transparent" />
+      <stop offset="45%" style="stop-color:rgba(255,255,255,0.45)" />
+      <stop offset="100%" style="stop-color:transparent" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="-860 0" to="860 0" dur="2.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softglow">
+      <feGaussianBlur stdDeviation="18" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="pixelglow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="860" height="160" fill="#060d18" rx="12"/>
+
+  <!-- Glow blob behind text -->
+  <ellipse cx="430" cy="85" rx="210" ry="65" fill="#0ea5e920" filter="url(#softglow)">
+    <animate attributeName="rx" values="190;230;190" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.9;0.5" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- ===================== PIXELATED STARS / PIXELS ===================== -->
+
+  <!-- Top left cluster -->
+  <rect x="30"  y="12" width="4" height="4" fill="#38bdf8" opacity="0.9" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.9;0.1;0.9" dur="1.8s" repeatCount="indefinite"/></rect>
+  <rect x="38"  y="8"  width="2" height="2" fill="#7dd3fc" opacity="0.7"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.3s" repeatCount="indefinite"/></rect>
+  <rect x="46"  y="14" width="4" height="4" fill="#bae6fd" opacity="0.6" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.6;0.05;0.6" dur="3.1s" repeatCount="indefinite"/></rect>
+  <rect x="22"  y="22" width="2" height="2" fill="#38bdf8" opacity="0.5"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="2.7s" repeatCount="indefinite"/></rect>
+  <rect x="58"  y="6"  width="3" height="3" fill="#0ea5e9" opacity="0.8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.8;0.15;0.8" dur="1.5s" repeatCount="indefinite"/></rect>
+  <rect x="14"  y="30" width="2" height="2" fill="#7dd3fc" opacity="0.4"><animate attributeName="opacity" values="0.4;0.9;0.4" dur="4.0s" repeatCount="indefinite"/></rect>
+
+  <!-- 8-bit cross star top-left -->
+  <rect x="70"  y="30" width="2" height="8" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/></rect>
+  <rect x="66"  y="34" width="10" height="2" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/></rect>
+  <rect x="72"  y="32" width="2" height="2" fill="#bae6fd" filter="url(#pixelglow)"><animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/></rect>
+
+  <!-- Left mid scattered -->
+  <rect x="18"  y="60" width="3" height="3" fill="#bae6fd" opacity="0.7" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.2s" repeatCount="indefinite"/></rect>
+  <rect x="28"  y="70" width="2" height="2" fill="#38bdf8" opacity="0.5"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="3.4s" repeatCount="indefinite"/></rect>
+  <rect x="10"  y="82" width="4" height="4" fill="#7dd3fc" opacity="0.6" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.6;0.05;0.6" dur="2.9s" repeatCount="indefinite"/></rect>
+  <rect x="42"  y="55" width="2" height="2" fill="#0ea5e9" opacity="0.4"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.7s" repeatCount="indefinite"/></rect>
+
+  <!-- 8-bit cross star left mid -->
+  <rect x="54"  y="78" width="2" height="8" fill="#7dd3fc" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></rect>
+  <rect x="50"  y="82" width="10" height="2" fill="#7dd3fc" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></rect>
+  <rect x="56"  y="80" width="2" height="2" fill="#bae6fd" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></rect>
+
+  <!-- Bottom left cluster -->
+  <rect x="20"  y="120" width="4" height="4" fill="#38bdf8" opacity="0.8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="2.6s" repeatCount="indefinite"/></rect>
+  <rect x="35"  y="132" width="2" height="2" fill="#bae6fd" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="1.9s" repeatCount="indefinite"/></rect>
+  <rect x="50"  y="118" width="3" height="3" fill="#0ea5e9" opacity="0.6" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="3.6s" repeatCount="indefinite"/></rect>
+  <rect x="10"  y="144" width="2" height="2" fill="#7dd3fc" opacity="0.4"><animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.1s" repeatCount="indefinite"/></rect>
+  <rect x="65"  y="136" width="4" height="4" fill="#38bdf8" opacity="0.5" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.5;0.05;0.5" dur="4.2s" repeatCount="indefinite"/></rect>
+  <rect x="78"  y="126" width="2" height="2" fill="#bae6fd" opacity="0.7"><animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.4s" repeatCount="indefinite"/></rect>
+
+  <!-- 8-bit cross star bottom-left -->
+  <rect x="92"  y="128" width="2" height="8" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/></rect>
+  <rect x="88"  y="132" width="10" height="2" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/></rect>
+  <rect x="94"  y="130" width="2" height="2" fill="#bae6fd" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/></rect>
+
+  <!-- Top right cluster -->
+  <rect x="780" y="10" width="4" height="4" fill="#38bdf8" opacity="0.9" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.9;0.1;0.9" dur="2.0s" repeatCount="indefinite"/></rect>
+  <rect x="790" y="6"  width="2" height="2" fill="#bae6fd" opacity="0.6"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.3s" repeatCount="indefinite"/></rect>
+  <rect x="800" y="14" width="3" height="3" fill="#7dd3fc" opacity="0.8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="1.6s" repeatCount="indefinite"/></rect>
+  <rect x="820" y="8"  width="4" height="4" fill="#0ea5e9" opacity="0.7" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></rect>
+  <rect x="838" y="18" width="2" height="2" fill="#38bdf8" opacity="0.5"><animate attributeName="opacity" values="0.5;0.05;0.5" dur="3.9s" repeatCount="indefinite"/></rect>
+  <rect x="846" y="26" width="3" height="3" fill="#bae6fd" opacity="0.8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.1s" repeatCount="indefinite"/></rect>
+
+  <!-- 8-bit cross star top-right -->
+  <rect x="766" y="28" width="2" height="8" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="1;0.15;1" dur="2.2s" repeatCount="indefinite"/></rect>
+  <rect x="762" y="32" width="10" height="2" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="1;0.15;1" dur="2.2s" repeatCount="indefinite"/></rect>
+  <rect x="768" y="30" width="2" height="2" fill="#bae6fd" filter="url(#pixelglow)"><animate attributeName="opacity" values="1;0.15;1" dur="2.2s" repeatCount="indefinite"/></rect>
+
+  <!-- Right mid scattered -->
+  <rect x="810" y="58" width="4" height="4" fill="#7dd3fc" opacity="0.6" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.6;0.05;0.6" dur="2.7s" repeatCount="indefinite"/></rect>
+  <rect x="832" y="66" width="2" height="2" fill="#38bdf8" opacity="0.8"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="1.8s" repeatCount="indefinite"/></rect>
+  <rect x="844" y="52" width="3" height="3" fill="#bae6fd" opacity="0.5" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/></rect>
+  <rect x="820" y="80" width="2" height="2" fill="#0ea5e9" opacity="0.7"><animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.3s" repeatCount="indefinite"/></rect>
+
+  <!-- 8-bit cross star right mid -->
+  <rect x="798" y="80" width="2" height="8" fill="#7dd3fc" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite"/></rect>
+  <rect x="794" y="84" width="10" height="2" fill="#7dd3fc" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite"/></rect>
+  <rect x="800" y="82" width="2" height="2" fill="#bae6fd" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite"/></rect>
+
+  <!-- Bottom right cluster -->
+  <rect x="780" y="120" width="4" height="4" fill="#38bdf8" opacity="0.7" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.7;0.05;0.7" dur="3.0s" repeatCount="indefinite"/></rect>
+  <rect x="800" y="132" width="2" height="2" fill="#bae6fd" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/></rect>
+  <rect x="818" y="118" width="3" height="3" fill="#7dd3fc" opacity="0.8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="1.9s" repeatCount="indefinite"/></rect>
+  <rect x="836" y="140" width="2" height="2" fill="#0ea5e9" opacity="0.6"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="3.7s" repeatCount="indefinite"/></rect>
+  <rect x="848" y="126" width="4" height="4" fill="#38bdf8" opacity="0.9" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.0s" repeatCount="indefinite"/></rect>
+
+  <!-- 8-bit cross star bottom-right -->
+  <rect x="756" y="128" width="2" height="8" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.1s" repeatCount="indefinite"/></rect>
+  <rect x="752" y="132" width="10" height="2" fill="#38bdf8" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.1s" repeatCount="indefinite"/></rect>
+  <rect x="758" y="130" width="2" height="2" fill="#bae6fd" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.1s" repeatCount="indefinite"/></rect>
+
+  <!-- Top center scattered -->
+  <rect x="200" y="8"  width="2" height="2" fill="#7dd3fc" opacity="0.4"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="3.1s" repeatCount="indefinite"/></rect>
+  <rect x="310" y="14" width="3" height="3" fill="#38bdf8" opacity="0.5" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.5;0.05;0.5" dur="2.6s" repeatCount="indefinite"/></rect>
+  <rect x="550" y="10" width="2" height="2" fill="#bae6fd" opacity="0.6"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="1.9s" repeatCount="indefinite"/></rect>
+  <rect x="650" y="6"  width="4" height="4" fill="#0ea5e9" opacity="0.5" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="3.4s" repeatCount="indefinite"/></rect>
+  <rect x="140" y="20" width="2" height="2" fill="#38bdf8" opacity="0.3"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.1s" repeatCount="indefinite"/></rect>
+  <rect x="720" y="16" width="3" height="3" fill="#7dd3fc" opacity="0.4" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/></rect>
+
+  <!-- Bottom center scattered -->
+  <rect x="180" y="148" width="3" height="3" fill="#38bdf8" opacity="0.6" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.6;0.05;0.6" dur="2.3s" repeatCount="indefinite"/></rect>
+  <rect x="340" y="152" width="2" height="2" fill="#7dd3fc" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.6s" repeatCount="indefinite"/></rect>
+  <rect x="520" y="150" width="4" height="4" fill="#bae6fd" opacity="0.7" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.8s" repeatCount="indefinite"/></rect>
+  <rect x="680" y="146" width="2" height="2" fill="#38bdf8" opacity="0.4"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="1.6s" repeatCount="indefinite"/></rect>
+  <rect x="260" y="144" width="3" height="3" fill="#0ea5e9" opacity="0.5" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.5;0.05;0.5" dur="3.3s" repeatCount="indefinite"/></rect>
+  <rect x="600" y="154" width="2" height="2" fill="#7dd3fc" opacity="0.6"><animate attributeName="opacity" values="0.6;0.15;0.6" dur="2.0s" repeatCount="indefinite"/></rect>
+
+  <!-- Extra floating pixels at various positions -->
+  <rect x="120" y="95" width="2" height="2" fill="#38bdf8" opacity="0.4"><animate attributeName="opacity" values="0.4;0.9;0.4" dur="3.8s" repeatCount="indefinite"/></rect>
+  <rect x="740" y="92" width="2" height="2" fill="#7dd3fc" opacity="0.5"><animate attributeName="opacity" values="0.1;0.7;0.1" dur="2.9s" repeatCount="indefinite"/></rect>
+  <rect x="105" y="45" width="3" height="3" fill="#bae6fd" opacity="0.3" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.5s" repeatCount="indefinite"/></rect>
+  <rect x="752" y="48" width="3" height="3" fill="#bae6fd" opacity="0.3" filter="url(#pixelglow)"><animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.5s" repeatCount="indefinite"/></rect>
+
+  <!-- ====== MAIN "Mar" TEXT ====== -->
+  <text x="50%" y="118" font-family="'Georgia', serif" font-size="120" font-weight="700" text-anchor="middle"
+        fill="url(#grad1)" filter="url(#glow)" opacity="0">
+    Mar
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze" begin="0.2s"/>
+    <animateTransform attributeName="transform" type="translate" from="0 22" to="0 0" dur="1.2s" fill="freeze" begin="0.2s"/>
+  </text>
+
+  <!-- Shimmer sweep over text -->
+  <text x="50%" y="118" font-family="'Georgia', serif" font-size="120" font-weight="700" text-anchor="middle"
+        fill="url(#shimmer)" opacity="0">
+    Mar
+    <animate attributeName="opacity" from="0" to="0.9" dur="0.1s" fill="freeze" begin="1.5s"/>
+  </text>
+</svg>
