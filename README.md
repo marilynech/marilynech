@@ -14,7 +14,7 @@
 
 ```
   Name    →  Marilyn Echeverria
-  Role    →  Data Science Intern
+  Role    →  SWE Intern
   Based   →  New York City, NY 🗽
   Company →  Pharmachute
   Vibe    →  Building cool things, one commit at a time
